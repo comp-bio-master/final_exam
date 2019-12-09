@@ -1,5 +1,7 @@
 # Computational Biology Final Exam
 
+Each person must work independently on this final.  This final is only for undergraduates.  You may use any and all resources at your disposal including the book, the lectures, and the internet.
+
 ## DNA Barcoding
 
 For the final exam, you will perform DNA barcoding on the samples collected during the [2019 Texas Bioblitz](http://www.tamucc.edu/news/2019/08/082819-tamucc-collaborates-with-smithsonian-utmsi-on-marine-bioblitz.html#.XWmdQihKhaR) 
