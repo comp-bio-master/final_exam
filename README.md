@@ -191,3 +191,10 @@ You will need to
 * use `ggplot` to recreate the following figures in the following files `Rplot.png`, `Rplot2.png`, `Rplot3.png`
 
 #### _Q7-10 in Microsoft Form_
+
+
+
+## Submission
+
+Submit by updating this repo with your R script and any other files that you created (be sure that I will be able to run it with minimal modification, for example use this line for your setwd:  `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))` which will set the working dir to that of the R script) 
+and *pushing it to GitHub*
