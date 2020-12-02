@@ -1,4 +1,6 @@
-# Computational Biology Final Exam (Extra Credit), Due 12/12 11:59 pm
+# Computational Biology Final Exam (Extra Credit), Due Sunday 12/6 11:59 pm
+
+This is extra credit and worth up to 20% of your final grade in the class. i.e. it is totally worth doing if you want to boost your grade.
 
 Each person must work independently on this final.  This final is only for undergraduates.  You may use any and all resources at your disposal including the book, the lectures, and the internet.
 
