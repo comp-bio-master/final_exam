@@ -1,4 +1,4 @@
-# Computational Biology Final Exam, Due 12/12 11:59 pm
+# Computational Biology Final Exam (Extra Credit), Due 12/12 11:59 pm
 
 Each person must work independently on this final.  This final is only for undergraduates.  You may use any and all resources at your disposal including the book, the lectures, and the internet.
 
