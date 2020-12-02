@@ -133,6 +133,8 @@ I looked at the manual for BLAST `blastn -help` as well as the blast results fro
 blastn -db nt -query 2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta -outfmt "7 qseqid stitle saccver qcovs pident evalue qseq" -max_target_seqs 50 -out results.out -remote
 ```
 
+Again, this may take some time.  You can type `ctrl-z` to pause the current command, then `bg` to run it in the background. This allows you to use your terminal. I suggest you read on while it is running and begin to answer some of the questions.
+
 Note that in the output, the line labeled "Fields" contains the column headers:
 
 * query id	-	sample name from the fasta file
@@ -146,7 +148,7 @@ Note that in the output, the line labeled "Fields" contains the column headers:
 
 #### _Q1-4 in Microsoft Form which can be found [here](https://forms.office.com/Pages/ResponsePage.aspx?id=8frLNKZngUepylFOslULZlFZdbyVx8RLiPt1GobhHnlUMzRBMFEzUFdLSkQwQTZWRlFNVUFUS09RTS4u)_
 
-
+---
 
 Now let us search on multiple sequences.  
 
