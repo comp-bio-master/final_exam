@@ -10,6 +10,7 @@ For the final exam, you will perform DNA barcoding on the samples collected duri
 
 This will involve downloading the command line BLAST software package which is used to search GenBank, running BLAST searches from the `bash` command line, and making graphs of the output using `R`.
 
+---
 
 ### Installing BLAST 
 
@@ -60,7 +61,7 @@ If `blastn` does not appear to be working, make sure you followed the steps abov
 
 _Note: the newest version of BLAST (2.9) has a bug when searching the online database, so we are using 2.8.1 instead._
 
-
+---
 
 ### Running a BLAST Search from Command Line
 
