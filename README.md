@@ -194,13 +194,17 @@ The columns in `tophit4.tsv` are:
 Your task is to make an R script called `tophit4.R` to visualize the data in `tophit4.tsv`
 
 You will need to 
-* (ubuntu-win only) make sure `tophit4.tsv` accessible by RStudio such as `/mnt/c/Users/YOURUSERNAME/Documents/final_exam`
+* (ubuntu-win only) make sure `tophit4.tsv` accessible by RStudio.  If you cloned your repo to a windows-accessible directory such as `/mnt/c/Users/YOURUSERNAME/Documents/final_exam`, then you should be fine
 * set your R-studio working directory to the location of `tophit4.tsv`
-           * (unbuntu-win only) R Studio is running in windows so you need to use windows paths. The equivalent windows path to the ubuntu path listed above is `c:/Users/YOURUSERNAME/Documents/final_exam`. 
+           * I would create the R file in your repo, then use `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))`
 * use the `tidyverse` tool called `read_tsv` to read in `tophit4.tsv`
 * use `ggplot` to recreate the following figures in the following files `Rplot.png`, `Rplot2.png`, `Rplot3.png`
 
 ![](Rplot.png)
+
+![](Rplot2.png)
+
+![](Rplot3.png)
 
 ---
 
@@ -210,5 +214,5 @@ You will need to
 
 ## Submission
 
-Submit by updating this repo with your R script and any other files that you created (be sure that I will be able to run it with minimal modification, for example use this line for your setwd:  `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))` which will set the working dir to that of the R script) 
+Submit by updating this repo with your R script and any other files that you created (be sure that I will be able to run it with no modifications, for example use this line for your setwd:  `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))` which will set the working dir to that of the R script) 
 and *pushing it to GitHub*
