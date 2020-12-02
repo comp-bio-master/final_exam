@@ -2,7 +2,7 @@
 
 Each person must work independently on this final.  This final is only for undergraduates.  You may use any and all resources at your disposal including the book, the lectures, and the internet.
 
-I am assuming that you will begin by cloning this repo to your computer.  Complete your work in this repo, then push the changes to github.
+I am assuming that you will begin by cloning this repo to your computer.  for unbuntu-win users, you should clone it to a location that is accessible by windows such as `/mnt/c/Users/YourUserName/Documents`.  Complete your work in this repo, then push the changes to github.
 
 ## DNA Barcoding
 
@@ -146,6 +146,7 @@ Note that in the output, the line labeled "Fields" contains the column headers:
 * evalue	-	"The Expect value (E) is a parameter that describes the number of hits one can "expect" to see by chance when searching a database of a particular size. It decreases exponentially as the Score (S) of the match increases. Essentially, the E value describes the random background noise. For example, an E value of 1 assigned to a hit can be interpreted as meaning that in a database of the current size one might expect to see 1 match with a similar score simply by chance."
 * query seq	-	sequence of the database record aligned to the query sequence
 
+---
 
 #### _Q1-4 in Microsoft Form which can be found [here](https://forms.office.com/Pages/ResponsePage.aspx?id=8frLNKZngUepylFOslULZlFZdbyVx8RLiPt1GobhHnlUMzRBMFEzUFdLSkQwQTZWRlFNVUFUS09RTS4u)_
 
@@ -160,10 +161,11 @@ If you have not done so already (Q4) concatenate the two fasta files in a new fi
 
 Then revise the blastn search to query `two_seqs.fasta`, change the max number of sequences returned to be 20, and save the blast results into a file called `results_twoseqs.out` (Q5) (extra credit if you also save this code into a bash script in your repo)
 
+---
 
 #### _Q5-6 in Microsoft Form_
 
-
+---
 
 ### Using R to Visualize Output from Blast
 
@@ -192,14 +194,19 @@ The columns in `tophit4.tsv` are:
 Your task is to make an R script called `tophit4.R` to visualize the data in `tophit4.tsv`
 
 You will need to 
-* move `tophit4.tsv` to a place on your computer where you can access it with RStudio
-* set your R working directory to the location of `tophit4.tsv`
+* (ubuntu-win only) make sure `tophit4.tsv` accessible by RStudio such as `/mnt/c/Users/YOURUSERNAME/Documents/final_exam`
+* set your R-studio working directory to the location of `tophit4.tsv`
+           * (unbuntu-win only) R Studio is running in windows so you need to use windows paths. The equivalent windows path to the ubuntu path listed above is `c:/Users/YOURUSERNAME/Documents/final_exam`. 
 * use the `tidyverse` tool called `read_tsv` to read in `tophit4.tsv`
 * use `ggplot` to recreate the following figures in the following files `Rplot.png`, `Rplot2.png`, `Rplot3.png`
 
+![](Rplot.png)
+
+---
+
 #### _Q7-10 in Microsoft Form_
 
-
+---
 
 ## Submission
 
