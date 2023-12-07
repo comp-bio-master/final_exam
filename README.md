@@ -1,4 +1,4 @@
-# Computational Biology Final Exam (Extra Credit), Due Sunday 12/6 11:59 pm
+# Computational Biology Final Exam (Extra Credit)
 
 This is extra credit and worth up to 20% of your final grade in the class. i.e. it is totally worth doing if you want to boost your grade.
 
@@ -21,6 +21,7 @@ To figure out how to install blast, I did a web search and found the following s
 * [BLAST Manual](https://www.ncbi.nlm.nih.gov/books/NBK279671/)
 * [etutorial.com](https://etutorials.org/Misc/blast/Part+IV+Industrial-Strength+BLAST/Chapter+10.+Installation+and+Command-Line+Tutorial/10.1+NCBI-BLAST+Installation/)
 
+Note that the following instructions assume you are installing version 2.8.1 to ensure that everything will work correctly.
 
 If you are using `Ubuntu`, follow these instructions:
 
@@ -49,10 +50,10 @@ You can move the BLAST tools into a directory in your PATH such as `/usr/local/b
 
 ```bash
 sudo cp ncbi-blast-2.8.1+/bin/* /usr/local/bin
-source ~/.bashrc
+#source ~/.bashrc
 ```
 
-Confirm that `blastn` will run by checking the version and viewing the manual (I am assuming that you are in your main exam directory)
+Confirm that `blastn` will run by checking the version and viewing the manual 
 
 ```bash
 blastn -version
@@ -61,7 +62,7 @@ blastn -help
 
 If `blastn` does not appear to be working, make sure you followed the steps above. You could also try closing and opening `ubunutu`
 
-_Note: the newest version of BLAST (2.9) has a bug when searching the online database, so we are using 2.8.1 instead._
+_Note: the newest version of BLAST (2.15) has a bug when searching the online database, so we are using 2.8.1 instead._
 
 ---
 
@@ -69,7 +70,7 @@ _Note: the newest version of BLAST (2.9) has a bug when searching the online dat
 
 Let us run a couple BLAST searches.  We will use the nucleotide database search tool called `blastn`
 
-The following sequence was collected from a fish during the [2019 Texas Bioblitz](http://www.tamucc.edu/news/2019/08/082819-tamucc-collaborates-with-smithsonian-utmsi-on-marine-bioblitz.html#.XWmdQihKhaR) .  The goal of this effort was to document the diversity of marine life in the Coastal Bend of Texas and create taxonomic-expert-verified DNA barcodes to improve public databases.
+The following sequence was collected from a fish during the [2019 Texas Bioblitz]() .  The goal of this effort was to document the diversity of marine life in the Coastal Bend of Texas and create taxonomic-expert-verified DNA barcodes to improve public databases.
 
 ```bash
 blastn -db nt -query 2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta -out results.out -remote
