@@ -169,11 +169,32 @@ If you have not done so already (Q4) concatenate the two fasta files in a new fi
 * `2019-USATXS-0703_Gobiidae-sp_Fish_R1_2019-11-12_H06.1.fasta`
 * `2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta`
 
-Then revise the blastn search to query `two_seqs.fasta`, change the max number of sequences returned to be 20, and save the blast results into a file called `results_twoseqs.out` (Q5) (extra credit if you also save this code into a bash script in your repo)
+Then revise the blastn search to query `two_seqs.fasta`, change the max number of sequences returned to be 20, and save the blast results into a file called `results_twoseqs.out`. Send the job to the background using `ctrl-z` and `bg` again.  Then, save the line of code to query `two_seqs.fasta` into a bash script named `blast_twoseqs.bash` in your repo.
 
 ---
 
 #### _Q5-6 in Microsoft Form_
+
+> [NOTE!]
+> You cannot complete MS Forms q6 until the `two_seqs.fasta` query completes.
+
+You can check whether the jobs you sent to the background are running with the `jobs` command.
+
+```bash
+jobs
+```
+```
+[1]-  Done                    blastn -db nt -query 2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta ...
+[2]+  Running                 blastn -db nt -query two_seqs.fasta ...
+```
+
+In the example output of `jobs` above, the first query completed, but the second has not yet. 
+
+---
+
+If it's taking a while, you can take a minute to employ some [Mindfulness and breathing techniques for exam stress](https://www.bcu.ac.uk/exams-and-revision/wellbeing/mindfulness-and-breathing-techniques), then see if your query has completed.
+ 
+![](https://cphfcrflaa.cloudimg.io/_bcuimages/mindfulness-and-breathing-techniques-for-exam-revision.jpg)
 
 ---
 
