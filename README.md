@@ -144,17 +144,17 @@ I looked at the manual for BLAST `blastn -help` as well as the blast results fro
 blastn -db nt -query 2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta -outfmt "7 qseqid stitle saccver qcovs pident evalue qseq" -max_target_seqs 50 -out results.out -remote
 ```
 
-Again, this may take some time.  You can type `ctrl-z` to pause the current command, then `bg` to run it in the background. This allows you to use your terminal. I suggest you read on while it is running and begin to answer some of the questions.
+Again, this may take some time.  You can type `ctrl-z` to pause the current command, then `bg` followed by the `enter/return` key to run it in the background. This allows you to use your terminal. I suggest you read on while it is running and begin to answer some of the questions.
 
 Note that in the output, the line labeled "Fields" contains the column headers:
 
-* query id	-	sample name from the fasta file
-* subject title	-	Title of database record matching the query sequence from the bioblitz
-* subject acc.ver	-	GenBank accession number of the record matching the query
-* % query coverage per subject	-	percent of query sequence that can be aligned to the database record
-* % identity	-	percent of aligned nucleotides that match (97% is typically considered a species match by default)
-* evalue	-	"The Expect value (E) is a parameter that describes the number of hits one can "expect" to see by chance when searching a database of a particular size. It decreases exponentially as the Score (S) of the match increases. Essentially, the E value describes the random background noise. For example, an E value of 1 assigned to a hit can be interpreted as meaning that in a database of the current size one might expect to see 1 match with a similar score simply by chance."
-* query seq	-	sequence of the database record aligned to the query sequence
+* `query id`	-	sample name from the fasta file
+* `subject title`	-	Title of database record matching the query sequence from the bioblitz
+* `subject acc.ver`	-	GenBank accession number of the record matching the query
+* `% query coverage per subject`	-	percent of query sequence that can be aligned to the database record
+* `% identity`	-	percent of aligned nucleotides that match (97% is typically considered a species match by default)
+* `evalue`	-	"The Expect value (E) is a parameter that describes the number of hits one can "expect" to see by chance when searching a database of a particular size. It decreases exponentially as the Score (S) of the match increases. Essentially, the E value describes the random background noise. For example, an E value of 1 assigned to a hit can be interpreted as meaning that in a database of the current size one might expect to see 1 match with a similar score simply by chance."
+* `query seq`	-	sequence of the database record aligned to the query sequence
 
 ---
 
