@@ -75,7 +75,7 @@ The following sequence was collected from a fish during the [2019 Texas Bioblitz
 blastn -db nt -query 2019-USATXS-0202_Chasmoides-logimaxilla_Fish_F1_2019-11-19_C02.1.fasta -out results.out -remote
 ```
 
-It can take a while (a few seconds to minutes) for the blast search to finish because (1) it takes time to search all of the nucleotide sequences in the database and (2) we are searching the online database, so you may have to wait for the searches of others to finish before yours can start.
+It can take a while (a few seconds to minutes) for the blast search to finish because (1) it takes time to search all of the nucleotide sequences in the database and (2) we are searching the online database, so you may have to wait for the searches of others to finish before yours can start.  NCBI throttles access to its databases from command line tools because you are expected to download the database if you are going to "hit" it with several queries.  If you hit it too many times, your ip address might become blackballed so just be patient.  If it's taking a while, you can take a minute to employ some [Mindfulness and breathing techniques for exam stress](https://www.bcu.ac.uk/exams-and-revision/wellbeing/mindfulness-and-breathing-techniques), then see if your query has completed.
 
 The results should look like this if you use `less -S` to view the `results.out` file
 
