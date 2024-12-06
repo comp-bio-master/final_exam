@@ -61,7 +61,7 @@ blastn -help
 
 If `blastn` does not appear to be working, make sure you followed the steps above. You could also try closing and opening `ubunutu`
 
-_Note: the newest version of BLAST (2.15) has a bug when searching the online database, so we are using 2.8.1 instead._
+_Note: some newer versions of `BLAST` such as `2.15` have a bug when searching the online database, so we are using 2.8.1 instead._
 
 ---
 
