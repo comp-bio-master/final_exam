@@ -26,7 +26,7 @@ Note that the following instructions assume you are installing version 2.8.1 to 
 If you are using `Ubuntu`, follow these instructions:
 
 ```bash
-# download the prcompiled unix binary which is in a compressed tarball 
+# download the prcompiled linux binary which is in a compressed tarball 
 wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.8.1/ncbi-blast-2.8.1+-x64-linux.tar.gz
 
 # decompress the tarball 
@@ -36,7 +36,7 @@ tar -zxvpf ncbi-blast-2.8.1+-x64-linux.tar.gz
 If you are using `MacOS`, follow these instructions:
 
 ```bash
-# download the prcompiled unix binary which is in a compressed tarball 
+# download the prcompiled unix-MacOS binary which is in a compressed tarball 
 wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.8.1/ncbi-blast-2.8.1+-x64-macosx.tar.gz
 
 # decompress the tarball 
