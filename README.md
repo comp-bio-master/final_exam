@@ -79,9 +79,9 @@ It can take a while (a few seconds to minutes) for the blast search to finish be
 
 ---
 
- If it's taking a while, you can take a minute to employ some [Mindfulness and breathing techniques for exam stress](https://www.bcu.ac.uk/exams-and-revision/wellbeing/mindfulness-and-breathing-techniques), then see if your query has completed.
+ If it's taking a while, surf [r/college Finals Stress](https://www.reddit.com/r/college/comments/gcru75/finals_stress/?rdt=54841), then see if your query has completed.
  
-![](https://cphfcrflaa.cloudimg.io/_bcuimages/mindfulness-and-breathing-techniques-for-exam-revision.jpg)
+![](https://www.crisistextline.org/wp-content/uploads/2019/04/Finals-Baby-MEME.png)
 
 ---
 
