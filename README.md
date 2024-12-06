@@ -192,7 +192,7 @@ In the example output of `jobs` above, the first query completed, but the second
 
 ---
 
-If it's taking a while, you can take a minute to employ some [Mindfulness and breathing techniques for exam stress](https://www.bcu.ac.uk/exams-and-revision/wellbeing/mindfulness-and-breathing-techniques), then see if your query has completed.
+If it's taking a while, you can take a minute to employ some [Mindfulness and breathing techniques for exam stress](https://www.bcu.ac.uk/exams-and-revision/wellbeing/mindfulness-and-breathing-techniques), then see if your query has completed and complete q6.
  
 ![](https://cphfcrflaa.cloudimg.io/_bcuimages/mindfulness-and-breathing-techniques-for-exam-revision.jpg)
 
