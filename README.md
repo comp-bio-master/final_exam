@@ -229,7 +229,8 @@ You will need to
 * (ubuntu-win only)  If you are having trouble locating your `final_exam` repo with Windows RStudio, open your [Windows File Explorer](https://www.microsoft.com/en-us/windows/tips/file-explorer) and type `\\wsl$\` into the "Address Bar", which accepts file paths, at the top. A dropdown of the dir options should appear and you can select one of the dirs beginning with `Ubuntu` and continue to navigate to your repo.  As an example, here is where it is on my computer `\\wsl$\Ubuntu-24.04\home\cbird\final_exam`
  
 * set your R-studio working directory to the location of `tophit4.tsv`
-           * I would create the R file in your repo, then use `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))`
+
+  * I would create the R file in your repo, then use `setwd(dirname(rstudioapi::getActiveDocumentContext()$path))`
   
 * use the `tidyverse` tool called `read_tsv` to read in `tophit4.tsv`
  
