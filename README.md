@@ -50,7 +50,6 @@ You can move the BLAST tools into a directory in your PATH such as `/usr/local/b
 
 ```bash
 sudo cp ncbi-blast-2.8.1+/bin/* /usr/local/bin
-#source ~/.bashrc
 ```
 
 Confirm that `blastn` will run by checking the version and viewing the manual 
